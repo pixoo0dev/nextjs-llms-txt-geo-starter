@@ -1,0 +1,26 @@
+{
+  "name": "nextjs-llms-txt-geo-starter",
+  "version": "1.0.0",
+  "description": "Production-ready Next.js 16 starter for dynamic /llms.txt, /llms-full.txt, AI crawler robots.ts, and IndexNow automation.",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "seo:indexnow": "node scripts/ping-indexnow.mjs"
+  },
+  "keywords": [
+    "nextjs",
+    "nextjs-16",
+    "llms-txt",
+    "geo",
+    "seo",
+    "indexnow",
+    "ai-search"
+  ],
+  "author": "Ahmed — Solution Web Design (https://pixoo.dev)",
+  "license": "MIT",
+  "homepage": "https://pixoo.dev/guides/nextjs-technical-seo-core-web-vitals-checklist",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pixoo0dev/nextjs-llms-txt-geo-starter.git"
+  }
+}
